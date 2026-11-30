@@ -33,9 +33,11 @@ def retrieve_best_snippet(query: str) -> Tuple[Optional[Dict], float]:
     best_score = 0.0
     for snip in REFERENCE_SNIPPETS:
         text_low = (snip["crop"] + " " + snip["category"] + " " + snip["text"]).lower()
-        q_tokens = set(q_rom.split())
-        overlap = sum(1 for t in q_tokens if len(t) > 2 and t in text_low)
+        q_tokens = [t for t in q_rom.split() if len(t) > 2]
+        overlap = sum(1 for t in q_tokens if t in text_low)
         crop_bonus = 40.0 if inferred_crop != "other" and inferred_crop in snip["crop"].lower() else 0.0
+        if overlap == 0 and crop_bonus == 0:
+            continue
         score = crop_bonus + overlap * 15.0 + fuzz.partial_ratio(q_rom, text_low) * 0.5
         if score > best_score:
             best_score = score
@@ -43,9 +45,33 @@ def retrieve_best_snippet(query: str) -> Tuple[Optional[Dict], float]:
     return best_snip, best_score
 
 
+def _is_greeting_or_meta(query: str) -> bool:
+    q = query.lower().strip(" ?!.,")
+    greetings = {"hi", "hello", "hey", "namaste", "namaskar", "hii", "helo"}
+    meta = ("what can u do", "what can you do", "who are you", "help", "kya kar sakte", "kaise madad")
+    return q in greetings or any(m in q for m in meta)
+
+
 def run_query(llm: Llama, query: str, snippet: Optional[str] = None) -> Dict:
     t0 = time.perf_counter()
     is_dev = any("\u0900" <= c <= "\u097f" for c in query)
+
+    if _is_greeting_or_meta(query):
+        msg = (
+            "नमस्ते! मैं एक ऑफलाइन कृषि सहायक हूं। आप मुझसे हिंदी या हिंग्लिश में फसलों (गेहूं, धान, सरसों, चना, आलू, टमाटर, गन्ना आदि) के रोग-कीट, खाद या पीएम-किसान, फसल बीमा (PMFBY) और मृदा स्वास्थ्य कार्ड के बारे में पूछ सकते हैं। अधिक सहायता के लिए KVK या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+            if is_dev
+            else "Namaste! Main ek offline krishi sahayak hoon. Aap mujhse Hindi ya Hinglish mein fasalon (gehu, dhan, sarso, chana, aloo, tamatar, ganna) ke rog-keet, khad, ya PM-KISAN, PMFBY aur Soil Health Card ke baare mein pooch sakte hain. Sahayata ke liye KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+        )
+        return {
+            "query": query,
+            "task1_json": "N/A (Greeting / Help)",
+            "retrieved_source": "System Introduction",
+            "task2_answer": msg,
+            "safety_flags": {"out_of_scope": None, "prohibited_chemical": None},
+            "latency_total_sec": round(time.perf_counter() - t0, 3),
+            "latency_task2_sec": 0.0,
+        }
+
     r1 = llm.create_chat_completion(
         messages=format_task1_messages(query),
         max_tokens=96,
