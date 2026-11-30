@@ -1,0 +1,21 @@
+# Core ML & QLoRA
+torch>=2.4.0
+transformers>=4.45.0
+datasets>=3.0.0
+peft>=0.13.0
+trl>=0.11.0
+bitsandbytes>=0.44.0
+accelerate>=1.0.0
+
+# Data cleaning, deduplication, evaluation
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.5.0
+rapidfuzz>=3.9.0
+huggingface_hub>=0.25.0
+tqdm>=4.66.0
+psutil>=6.0.0
+pyarrow>=17.0.0
+
+# Edge / GGUF inference
+llama-cpp-python>=0.3.0
