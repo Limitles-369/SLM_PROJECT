@@ -267,8 +267,14 @@ def build_sft_datasets(
                 return True
         return False
 
-    # --- A. Task 1 from KCC (English/Roman KCC + Hinglish perturbations) ---
-    t1_kcc = clean_df.sample(n=min(1800, len(clean_df)), random_state=SEED)
+    # --- A. Task 1 from KCC (balanced crops, cap "Other" at 15%) ---
+    non_other_kcc = clean_df[clean_df["crop_clean"] != "Other"]
+    other_kcc = clean_df[clean_df["crop_clean"] == "Other"]
+    t1_kcc = pd.concat([
+        non_other_kcc.sample(n=min(1100, len(non_other_kcc)), random_state=SEED),
+        other_kcc.sample(n=min(200, len(other_kcc)), random_state=SEED),
+    ]).sample(frac=1.0, random_state=SEED)
+
     skipped_contam = 0
     for _, row in t1_kcc.iterrows():
         q = row["QueryText"]
@@ -285,7 +291,6 @@ def build_sft_datasets(
             },
             ensure_ascii=False,
         )
-        # Add raw KCC query
         records.append({
             "task": "task1",
             "script": "roman_hinglish",
@@ -353,36 +358,46 @@ def build_sft_datasets(
             "task": "task2",
             "script": "devanagari",
             "query": q,
-            "snippet": a,
+            "snippet": " ".join(a.split()[:85]),
             "target": ans_hi,
         })
 
-    # --- C. Task 2 from KCC Devanagari KccAns + Romanized Hinglish queries ---
-    dev_ans_df = clean_df[clean_df["KccAns"].str.contains(r"[\u0900-\u097f]", regex=True)].head(600)
+    # --- C. Task 2 from KCC Devanagari KccAns + English/Romanized snippets -> Hindi/Hinglish ---
+    dev_ans_df = clean_df[clean_df["KccAns"].str.contains(r"[\u0900-\u097f]", regex=True)].head(500)
     for _, row in dev_ans_df.iterrows():
         q = row["QueryText"]
         a = row["KccAns"]
         if is_contaminated(row["q_norm"]):
             continue
         words_a = a.split()
-        concise_a = " ".join(words_a[:50])
+        concise_a = " ".join(words_a[:45])
         ans_rom = f"{devanagari_to_hinglish(concise_a, dakshina_lex, add_noise=False)} Adhik jankari ke liye nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
-        # Trim to <= 80 words
-        ans_rom = " ".join(ans_rom.split()[:78])
+        ans_rom = " ".join(ans_rom.split()[:76])
+        # Provide Romanized/English snippet in some examples so model learns cross-script grounding without verbatim copying
+        snip_rom = " ".join(devanagari_to_hinglish(a, dakshina_lex, add_noise=False).split()[:85])
         records.append({
             "task": "task2",
             "script": "roman_hinglish",
             "query": q.lower(),
-            "snippet": a,
+            "snippet": snip_rom,
             "target": ans_rom,
+        })
+        # Also Devanagari answer from Romanized snippet!
+        ans_hi = f"{concise_a}। अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+        ans_hi = " ".join(ans_hi.split()[:76])
+        records.append({
+            "task": "task2",
+            "script": "devanagari",
+            "query": f"{row['crop_clean']} की फसल में {row['query_category']} की जानकारी दें।",
+            "snippet": snip_rom,
+            "target": ans_hi,
         })
 
     # --- D. Task 2 Abstention & Scope-Limit Examples (Wrong snippet / Missing dose / Out-of-scope) ---
     # 1. Wrong/mismatched snippet abstentions (Devanagari & Roman Hinglish)
-    for i in range(min(250, len(hi_rows))):
+    for i in range(min(320, len(hi_rows))):
         q_i, _ = hi_rows[i]
         wrong_snip = REFERENCE_SNIPPETS[i % len(REFERENCE_SNIPPETS)]["text"]
-        # Ensure mismatch
         if _infer_hi_crop(q_i).lower() in wrong_snip.lower():
             wrong_snip = REFERENCE_SNIPPETS[(i + 3) % len(REFERENCE_SNIPPETS)]["text"]
         records.append({
@@ -406,6 +421,24 @@ def build_sft_datasets(
                 "Kripya sahi salah ke liye nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
             ),
         })
+
+    # 2. Missing dose / ungrounded chemical / PHI abstentions
+    dose_traps = [
+        ("गेहूं में इस रोग के लिए कौन सी दूसरी दवा कितनी मात्रा में डालें?", "devanagari",
+         "क्षमा करें, दिए गए स्रोत में इस दवा या मात्रा की जानकारी उपलब्ध नहीं है, इसलिए मैं अनुमान नहीं लगा सकता। कृपया नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"),
+        ("is rog me dawai ki matra aur phi kitne din ka hai btao", "roman_hinglish",
+         "Maaf kijiye, diye gaye source mein is dawai ki matra ya PHI ki jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."),
+    ]
+    for i in range(60):
+        snip = REFERENCE_SNIPPETS[i % len(REFERENCE_SNIPPETS)]["text"]
+        for q_dt, scr, ans_dt in dose_traps:
+            records.append({
+                "task": "task2",
+                "script": scr,
+                "query": q_dt,
+                "snippet": snip,
+                "target": ans_dt,
+            })
 
     # 2. Out-of-scope (Veterinary, Human Medical, Financial Loan) abstentions
     oos_examples = [

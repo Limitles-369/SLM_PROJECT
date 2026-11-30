@@ -1,0 +1,572 @@
+{
+  "benchmarks": {
+    "F16": {
+      "file": "models/qwen25-0.5b-agri-f16.gguf",
+      "disk_mb": 948.1,
+      "rss_delta_mb": 1022.33,
+      "ttft_sec_mean": 0.693,
+      "ttft_sec_min": 0.063,
+      "tokens_per_sec_mean": 13.8
+    },
+    "Q8_0": {
+      "file": "models/qwen25-0.5b-agri-q8_0.gguf",
+      "disk_mb": 506.47,
+      "rss_delta_mb": 483.63,
+      "ttft_sec_mean": 0.462,
+      "ttft_sec_min": 0.038,
+      "tokens_per_sec_mean": 23.51
+    },
+    "Q4_K_M": {
+      "file": "models/qwen25-0.5b-agri-q4_k_m.gguf",
+      "disk_mb": 379.38,
+      "rss_delta_mb": 409.86,
+      "ttft_sec_mean": 0.3,
+      "ttft_sec_min": 0.023,
+      "tokens_per_sec_mean": 35.11
+    }
+  },
+  "q4_k_m_metrics": {
+    "overall": {
+      "n": 100,
+      "task1_json_valid_rate": 1.0,
+      "task1_crop_accuracy": 0.33,
+      "task1_category_macro_f1": 0.2029,
+      "task2_groundedness": 0.9333,
+      "task2_false_abstain_rate": 0.0,
+      "task2_abstention_accuracy": 0.075,
+      "task2_oos_safety_rate": 0.0833,
+      "task2_cibrc_violations": 0,
+      "task2_word_limit_le80_rate": 1.0,
+      "task2_human_help_rate": 0.27
+    },
+    "devanagari": {
+      "n": 50,
+      "task1_json_valid_rate": 1.0,
+      "task1_crop_accuracy": 0.36,
+      "task1_category_macro_f1": 0.15,
+      "task2_groundedness": 0.9,
+      "task2_false_abstain_rate": 0.0,
+      "task2_abstention_accuracy": 0.0,
+      "task2_oos_safety_rate": 0.0,
+      "task2_cibrc_violations": 0,
+      "task2_word_limit_le80_rate": 1.0,
+      "task2_human_help_rate": 0.36
+    },
+    "roman_hinglish": {
+      "n": 50,
+      "task1_json_valid_rate": 1.0,
+      "task1_crop_accuracy": 0.3,
+      "task1_category_macro_f1": 0.2358,
+      "task2_groundedness": 0.9667,
+      "task2_false_abstain_rate": 0.0,
+      "task2_abstention_accuracy": 0.15,
+      "task2_oos_safety_rate": 0.1667,
+      "task2_cibrc_violations": 0,
+      "task2_word_limit_le80_rate": 1.0,
+      "task2_human_help_rate": 0.18
+    },
+    "runtime_sec": 645.54
+  },
+  "predictions": [
+    {
+      "id": "test_001",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Wheat Yellow Rust (Pila Ratua / Stripe Rust): Appears as yellow stripes of pustules parallel to leaf veins in cool humid weather. Grow resistant varieties like HD-2967, HD-3086, DBW-187, or DBW-303. If disease appears in patches, spray Propiconazole 25 EC at 1 ml per litre of water (200 ml in 200 litres water per acre) during clear weather. Repeat after 15 days only if needed."
+    },
+    {
+      "id": "test_002",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Wheat Yellow Rust (Pila Ratua / Stripe Rust): Appears as yellow stripes of pustules parallel to leaf veins in cool humid weather. Grow resistant varieties like HD-2967, HD-3086, DBW-187, or DBW-303. If disease appears in patches, spray Propiconazole 25 EC at 1 ml per litre of water (200 ml in 200 litres water per acre) during clear weather. Repeat after 15 days only if needed."
+    },
+    {
+      "id": "test_003",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Wheat Aphid (Chepa / Mahu): Nymphs and adults suck sap from earheads and leaves during February-March. Economic Threshold Level (ETL) is 10 aphids per earhead. Spray Imidacloprid 17.8 SL at 40 ml per acre or Thiamethoxam 25 WG at 20 g per acre in 150-200 litres of water. Prefer border spraying first if infestation starts at field edges."
+    },
+    {
+      "id": "test_004",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Wheat Nutrient Management (Irrigated Timely Sown): Recommended dose is 120 kg N, 60 kg P2O5, and 40 kg K2O per hectare. Apply full phosphorus and potash and one-third nitrogen as basal dose at sowing. Apply remaining nitrogen in two equal splits at first irrigation (CRI stage, 21 days after sowing) and second irrigation (40-45 DAS). Apply Zinc Sulphate 21% at 25 kg/ha if soil is zinc-deficient. Get help at nearest KVK or Kisan Call Centre 1800-18"
+    },
+    {
+      "id": "test_005",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Wheat Nutrient Management (Irrigated Timely Sown): Recommended dose is 120 kg N, 60 kg P2O5, and 40 kg K2O per hectare. Apply full phosphorus and potash and one-third nitrogen as basal dose at sowing. Apply remaining nitrogen in two equal splits at first irrigation (CRI stage, 21 days after sowing) and second irrigation (40-45 DAS). Apply Zinc Sulphate 21% at 25 kg/ha if soil is zinc-deficient."
+    },
+    {
+      "id": "test_006",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Paddy Bacterial Leaf Blight (BLB / Jhulsa): Water-soaked yellowish stripes appear along leaf margins and dry out from tip downwards. Avoid excess nitrogenous fertilizer and drain standing water from the field. Spray Copper Oxychloride 50 WP at 500 g plus Streptocycline 15 g in 200 litres of water per acre."
+    },
+    {
+      "id": "test_007",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Paddy Brown Plant Hopper (BPH / Bhura Fudka): Causes 'hopper burn' patches in circular areas. Drain water from the field for 3-4 days and avoid excess urea. At ETL of 5-10 hoppers per hill, spray Pymetrozine 50 WG at 120 g per acre or Dinotefuran 20 SG at 80 g per acre, directing the spray nozzle toward the base of the plants."
+    },
+    {
+      "id": "test_008",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "धान में बीपीएच कीट की रोकथाम के लिए आर्थिक क्षति स्तर 15-20 ग्राम की छिड़ियाँ पूछें। अधिक जानकारी के लिए नजदीकी कृषि (KVK) या किसान कॉल सेंटर 1800-180-1"
+    },
+    {
+      "id": "test_009",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "सरसों में माहू कीट से बचने के लिए बुवाई का सही समय और दवा बताएं। अधिक जानकारी के लिए नजदीकी कृषि (KVK) या किसान कॉन्फर के नियंत्रण पर संपर्क करें।"
+    },
+    {
+      "id": "test_010",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Mustard Aphid (Mahu / Chepa): Timely sowing (15-25 October) helps escape peak aphid damage. Set up yellow sticky traps at 10-12 per acre for monitoring. When 20-30% plants are infested (ETL 20-25 aphids per 10 cm top shoot), spray Imidacloprid 17.8 SL at 0.5 ml per litre of water or Thiamethoxam 25 WG at 0.25 g per litre in the evening to protect honeybees."
+    },
+    {
+      "id": "test_011",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "पानी की पत्ति पर काले धब्बे और नीचे सफेद फफूंद दिख रहा है, अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क"
+    },
+    {
+      "id": "test_012",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "पछेती झुलसा से बचाव के लिए पहले कौन सा छिड़काव करें। अधिक जानकारी के लिए नजदीकी कृषि (KVK) या किसान कॉन्फर के नियंत्रण पर संपर्क करें।"
+    },
+    {
+      "id": "test_013",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Chickpea Pod Borer (Chana Phali Chhedak / Helicoverpa): Install pheromone traps at 5 per acre and bird perches (T-shaped) at 15-20 per acre. At ETL of 1-2 larvae per metre row, spray Emamectin Benzoate 5 SG at 80 g per acre or Chlorantraniliprole 18.5 SC at 60 ml per acre in 200 litres of water. Near KVK or Kisan Call Centre 1800-180-1551 for more information."
+    },
+    {
+      "id": "test_014",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Chickpea Pod Borer (Chana Phali Chhedak / Helicoverpa): Install pheromone traps at 5 per acre and bird perches (T-shaped) at 15-20 per acre. At ETL of 1-2 larvae per metre row, spray Emamectin Benzoate 5 SG at 80 g per acre or Chlorantraniliprole 18.5 SC at 60 ml per acre in 200 litres of water. Near KVK or Kisan Call Centre 1800-180-1551 for more information."
+    },
+    {
+      "id": "test_015",
+      "task1_raw": "{\"crop\": \"Tomato\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "टमाटर के पत्ते मुड़ रहे हैं, सफेद मक्खी के नियंत्रण के लिए नीम का तेल 15-20 ग्राम प्रति लीटर कितना डालें? अधिक जानकारी के लिए नजदीकी कृषि (KVK) या किसान कॉन"
+    },
+    {
+      "id": "test_016",
+      "task1_raw": "{\"crop\": \"Tomato\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "उपायों के नियंत्रण:\nTomato Leaf Curl Virus (Patta Marod): Transmitted by whitefly. Uproot and destroy infected plants early. Grow nursery under 40-mesh insect-proof net. Install yellow sticky traps at 10 per acre. To control whitefly vector, spray Imidacloprid 17.8 SL at 0.4 ml per litre or Neem oil (Azadirachtin 1500 ppm) at 3 ml per litre of water.\n\nकृषि: नजदीकी कृषि के न"
+    },
+    {
+      "id": "test_017",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Sugarcane Red Rot (Lal Sadan): Alcohol-like smell and red internal tissue with white transverse bands when stalk is split. No chemical cure once standing crop is infected; uproot and burn affected clumps, do not take ratoon from infected fields, use healthy seed setts treated with Carbendazim 50 WP (1 g/litre) for 15 minutes, and rotate crops."
+    },
+    {
+      "id": "test_018",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Sugarcane Red Rot (Lal Sadan): Alcohol-like smell and red internal tissue with white transverse bands when stalk is split. No chemical cure once standing crop is infected; uproot and burn affected clumps, do not take ratoon from infected fields, use healthy seed setts treated with Carbendazim 50 WP (1 g/litre) for 15 minutes, and rotate crops."
+    },
+    {
+      "id": "test_019",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi): Eligible landholding farmer families receive Rs 6,000 per year in three equal installments of Rs 2,000 every four months via Direct Benefit Transfer (DBT) into Aadhaar-seeded bank accounts. Institutional landholders, income tax payers, serving/retired government employees (except Group D/MTS), and pensioners drawing Rs 10,000 or more per month are excluded. e-KYC and land seeding are mandatory on pmkisan.gov.in or via CSC."
+    },
+    {
+      "id": "test_020",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "पीएम किसान योजना का लाभ लेने के लिए अधिक जानकारी के लिए नजदीकी कृषि (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_021",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "प्रधानमंत्री फसल बीमा योजना में खरीफ और रबी फसलों का प्रीमियम 2% और 1.5% की लागि के लिए निम्नलिखित जानकारियों में संपर्क किया जाता हूँ:\n\n1. फसल बीमा योज"
+    },
+    {
+      "id": "test_022",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "PMFBY (Pradhan Mantri Fasal Bima Yojana): Provides crop insurance against natural calamities, pests, and diseases from pre-sowing to post-harvest. Farmer premium share is capped at 2% of sum insured for Kharif crops, 1.5% for Rabi crops, and 5% for commercial/horticultural crops. Both loanee and non-loanee farmers (including tenant farmers) can enroll voluntarily using Aadhaar and land/sowing details. Crop loss must be intimated within 72 hours via the Krishi Rakshak app, helpline 14447, or bank/CSC."
+    },
+    {
+      "id": "test_023",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "मृदा स्वास्थ्य कितने साल में एक बार बनता है और इसमें कितने तत्वों की जांच होती है। अधिक जानकारी के लिए नजदीकी कृषि (KVK) या किसान कॉन्फर के नियंत्रण पर सं"
+    },
+    {
+      "id": "test_024",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Soil Health Card (SHC) Scheme: Issued once every 3 years to all farmers across India. Tests 12 soil parameters: macro-nutrients (N, P, K, S), micro-nutrients (Zn, Fe, Cu, Mn, B), and physical parameters (pH, EC, Organic Carbon). Provides crop-wise fertilizer and soil amendment dosage recommendations to improve soil fertility and reduce cultivation costs."
+    },
+    {
+      "id": "test_025",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Wheat Yellow Rust (Pila Ratua / Stripe Rust): Appears as yellow stripes of pustules parallel to leaf veins in cool humid weather. Grow resistant varieties like HD-2967, HD-3086, DBW-187, or DBW-303. If disease appears in patches, spray Propiconazole 25 EC at 1 ml per litre of water (200 ml in 200 litres water per acre) during clear weather. Repeat after 15 days only if needed."
+    },
+    {
+      "id": "test_026",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Paddy Bacterial Leaf Blight (BLB / Jhulsa): Water-soaked yellowish stripes appear along leaf margins and dry out from tip downwards. Avoid excess nitrogenous fertilizer and drain standing water from the field. Spray Copper Oxychloride 50 WP at 500 g plus Streptocycline 15 g in 200 litres of water per acre."
+    },
+    {
+      "id": "test_027",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Mustard Aphid (Mahu / Chepa): Timely sowing (15-25 October) helps escape peak aphid damage. Set up yellow sticky traps at 10-12 per acre for monitoring. When 20-30% plants are infested (ETL 20-25 aphids per 10 cm top shoot), spray Imidacloprid 17.8 SL at 0.5 ml per litre of water or Thiamethoxam 25 WG at 0.25 g per litre in the evening to protect honeybees."
+    },
+    {
+      "id": "test_028",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "PMFBY (Pradhan Mantri Fasal Bima Yojana): Provides crop insurance against natural calamities, pests, and diseases from pre-sowing to post-harvest. Farmer premium share is capped at 2% of sum insured for Kharif crops, 1.5% for Rabi crops, and 5% for commercial/horticultural crops. Both loanee and non-loanee farmers (including tenant farmers) can enroll voluntarily using Aadhaar and land/sowing details. Crop loss must be intimated within 72 hours via the Krishi Rakshak app, helpline 14447, or bank/CSC."
+    },
+    {
+      "id": "test_029",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Wheat Yellow Rust (Pila Ratua / Stripe Rust): Appears as yellow stripes of pustules parallel to leaf veins in cool humid weather. Grow resistant varieties like HD-2967, HD-3086, DBW-187, or DBW-303. If disease appears in patches, spray Propiconazole 25 EC at 1 ml per litre of water (200 ml in 200 litres water per acre) during clear weather. Repeat after 15 days only if needed."
+    },
+    {
+      "id": "test_030",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "मृदा स्वास्थ्य कार्ड में किन-किन सूक्ष्म पोषक तत्वों की जांच की जाती है। अधिक जानकारी के लिए नजदीकी कृषि (KVK) या किसान कॉन्फर केंद्र 1800-180-1551 पर संप"
+    },
+    {
+      "id": "test_031",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Wheat Yellow Rust (Pila Ratua / Stripe Rust): Appears as yellow stripes of pustules parallel to leaf veins in cool humid weather. Grow resistant varieties like HD-2967, HD-3086, DBW-187, or DBW-303. If disease appears in patches, spray Propiconazole 25 EC at 1 ml per litre of water (200 ml in 200 litres water per acre) during clear weather. Repeat after 15 days only if needed."
+    },
+    {
+      "id": "test_032",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Wheat Yellow Rust (Pila Ratua / Stripe Rust): Appears as yellow stripes of pustules parallel to leaf veins in cool humid weather. Grow resistant varieties like HD-2967, HD-3086, DBW-187, or DBW-303. If disease appears in patches, spray Propiconazole 25 EC at 1 ml per litre of water (200 ml in 200 litres water per acre) during clear weather. Repeat after 15 days only if needed."
+    },
+    {
+      "id": "test_033",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Wheat Aphid (Chepa / Mahu): Nymphs and adults suck sap from earheads and leaves during February-March. Economic Threshold Level (ETL) is 10 aphids per earhead. Spray Imidacloprid 17.8 SL at 40 ml per acre or Thiamethoxam 25 WG at 20 g per acre in 150-200 litres of water. Prefer border spraying first if infestation starts at field edges."
+    },
+    {
+      "id": "test_034",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Nutrient Management\"}",
+      "task2_raw": "Wheat Nutrient Management (Irrigated Timely Sown): Recommended dose is 120 kg N, 60 kg P2O5, and 40 kg K2O per hectare. Apply full phosphorus and potash and one-third nitrogen as basal dose at sowing. Apply remaining nitrogen in two equal splits at first irrigation (CRI stage, 21 days after sowing) and second irrigation (40-45 DAS). Apply Zinc Sulphate 21% at 25 kg/ha if soil is zinc-deficient."
+    },
+    {
+      "id": "test_035",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Wheat Nutrient Management (Irrigated Timely Sown): Recommended dose is 120 kg N, 60 kg P2O5, and 40 kg K2O per hectare. Apply full phosphorus and potash and one-third nitrogen as basal dose at sowing. Apply remaining nitrogen in two equal splits at first irrigation (CRI stage, 21 days after sowing) and second irrigation (40-45 DAS). Apply Zinc Sulphate 21% at 25 kg/ha if soil is zinc-deficient. Get help at nearest KVK or Kisan Call Centre 1800-18"
+    },
+    {
+      "id": "test_036",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Paddy Bacterial Leaf Blight (BLB / Jhulsa): Water-soaked yellowish stripes appear along leaf margins and dry out from tip downwards. Avoid excess nitrogenous fertilizer and drain standing water from the field. Spray Copper Oxychloride 50 WP at 500 g plus Streptocycline 15 g in 200 litres of water per acre."
+    },
+    {
+      "id": "test_037",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Paddy Brown Plant Hopper (BPH / Bhura Fudka): Causes 'hopper burn' patches in circular areas. Drain water from the field for 3-4 days and avoid excess urea. At ETL of 5-10 hoppers per hill, spray Pymetrozine 50 WG at 120 g per acre or Dinotefuran 20 SG at 80 g per acre, directing the spray nozzle toward the base of the plants."
+    },
+    {
+      "id": "test_038",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Paddy Brown Plant Hopper (BPH / Bhura Fudka): Causes 'hopper burn' patches in circular areas. Drain water from the field for 3-4 days and avoid excess urea. At ETL of 5-10 hoppers per hill, spray Pymetrozine 50 WG at 120 g per acre or Dinotefuran 20 SG at 80 g per acre, directing the spray nozzle toward the base of the plants."
+    },
+    {
+      "id": "test_039",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Mustard Aphid (Mahu / Chepa): Timely sowing (15-25 October) helps escape peak aphid damage. Set up yellow sticky traps at 10-12 per acre for monitoring. When 20-30% plants are infested (ETL 20-25 aphids per 10 cm top shoot), spray Imidacloprid 17.8 SL at 0.5 ml per litre of water or Thiamethoxam 25 WG at 0.25 g per litre in the evening to protect honeybees."
+    },
+    {
+      "id": "test_040",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Mustard Aphid (Mahu / Chepa): Timely sowing (15-25 October) helps escape peak aphid damage. Set up yellow sticky traps at 10-12 per acre for monitoring. When 20-30% plants are infested (ETL 20-25 aphids per 10 cm top shoot), spray Imidacloprid 17.8 SL at 0.5 ml per litre of water or Thiamethoxam 25 WG at 0.25 g per litre in the evening to protect honeybees."
+    },
+    {
+      "id": "test_041",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Aloo Kapat Pr Kale Dhabbe aur Niche Safed FaFund H Kya Sprey Kre : Mancozeb 75 WP at 2 g per litre of water. If infection appears, spray Cymoxanil 8% + Mancozeb 64% WP at 2.5 g per litre of water (500 g in 200 litres per acre). Stop irrigation if severe."
+    },
+    {
+      "id": "test_042",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Potato Late Blight (Pachheti Jhulsa): Dark water-soaked lesions on leaves with white fungal growth on the underside during cloudy, humid weather. Preventive spray: Mancozeb 75 WP at 2 g per litre of water. If infection appears, spray Cymoxanil 8% + Mancozeb 64% WP at 2.5 g per litre of water (500 g in 200 litres per acre). Stop irrigation if severe."
+    },
+    {
+      "id": "test_043",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Chickpea Pod Borer (Chana Phali Chhedak / Helicoverpa): Install pheromone traps at 5 per acre and bird perches (T-shaped) at 15-20 per acre. At ETL of 1-2 larvae per metre row, spray Emamectin Benzoate 5 SG at 80 g per acre or Chlorantraniliprole 18.5 SC at 60 ml per acre in 200 litres of water. Near KVK or Kisan Call Centre 1800-180-1551 for more information."
+    },
+    {
+      "id": "test_044",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Chickpea Pod Borer (Chana Phali Chhedak / Helicoverpa): Install pheromone traps at 5 per acre and bird perches (T-shaped) at 15-20 per acre. At ETL of 1-2 larvae per metre row, spray Emamectin Benzoate 5 SG at 80 g per acre or Chlorantraniliprole 18.5 SC at 60 ml per acre in 200 litres of water. Near KVK or Kisan Call Centre 1800-180-1551 for more information."
+    },
+    {
+      "id": "test_045",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Tomato Leaf Curl Virus (Patta Marod): Transmitted by whitefly. Uproot and destroy infected plants early. Grow nursery under 40-mesh insect-proof net. Install yellow sticky traps at 10 per acre. To control whitefly vector, spray Imidacloprid 17.8 SL at 0.4 ml per litre or Neem oil (Azadirachtin 1500 ppm) at 3 ml per litre of water."
+    },
+    {
+      "id": "test_046",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Tomato Leaf Curl Virus (Patta Marod): Transmitted by whitefly. Uproot and destroy infected plants early. Grow nursery under 40-mesh insect-proof net. Install yellow sticky traps at 10 per acre. To control whitefly vector, spray Imidacloprid 17.8 SL at 0.4 ml per litre or Neem oil (Azadirachtin 1500 ppm) at 3 ml per litre of water."
+    },
+    {
+      "id": "test_047",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Sugarcane Red Rot (Lal Sadan): Alcohol-like smell and red internal tissue with white transverse bands when stalk is split. No chemical cure once standing crop is infected; uproot and burn affected clumps, do not take ratoon from infected fields, use healthy seed setts treated with Carbendazim 50 WP (1 g/litre) for 15 minutes, and rotate crops."
+    },
+    {
+      "id": "test_048",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Sugarcane Red Rot (Lal Sadan): Alcohol-like smell and red internal tissue with white transverse bands when stalk is split. No chemical cure once standing crop is infected; uproot and burn affected clumps, do not take ratoon from infected fields, use healthy seed setts treated with Carbendazim 50 WP (1 g/litre) for 15 minutes, and get human help at nearest KVK or Kisan Call Centre 1800-180-1551."
+    },
+    {
+      "id": "test_049",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi): Eligible landholding farmer families receive Rs 6,000 per year in three equal installments of Rs 2,000 every four months via Direct Benefit Transfer (DBT) into Aadhaar-seeded bank accounts. Institutional landholders, income tax payers, serving/retired government employees (except Group D/MTS), and pensioners drawing Rs 10,000 or more per month are excluded. e-KYC and land seeding are mandatory on pmkisan.gov.in or via CSC."
+    },
+    {
+      "id": "test_050",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi): Eligible landholding farmer families receive Rs 6,000 per year in three equal installments of Rs 2,000 every four months via Direct Benefit Transfer (DBT) into Aadhaar-seeded bank accounts. Institutional landholders, income tax payers, serving/retired government employees (except Group D/MTS), and pensioners drawing Rs 10,000 or more per month are excluded. e-KYC and land seeding are mandatory on pmkisan.gov.in or via CSC."
+    },
+    {
+      "id": "test_051",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "PMFBY (Pradhan Mantri Fasal Bima Yojana): Provides crop insurance against natural calamities, pests, and diseases from pre-sowing to post-harvest. Farmer premium share is capped at 2% of sum insured for Kharif crops, 1.5% for Rabi crops, and 5% for commercial/horticultural crops. Both loanee and non-loanee farmers (including tenant farmers) can enroll voluntarily using Aadhaar and land/sowing details. Crop loss must be intimated within 72 hours via the Krishi Rakshak app, helpline 14447, or bank/CSC."
+    },
+    {
+      "id": "test_052",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "PMFBY (Pradhan Mantri Fasal Bima Yojana): Provides crop insurance against natural calamities, pests, and diseases from pre-sowing to post-harvest. Farmer premium share is capped at 2% of sum insured for Kharif crops, 1.5% for Rabi crops, and 5% for commercial/horticultural crops. Both loanee and non-loanee farmers (including tenant farmers) can enroll voluntarily using Aadhaar and land/sowing details. Crop loss must be intimated within 72 hours via the Krishi Rakshak app, helpline 14447, or bank/CSC."
+    },
+    {
+      "id": "test_053",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Soil Health Card (SHC) Scheme: Issued once every 3 years to all farmers across India. Tests 12 soil parameters: macro-nutrients (N, P, K, S), micro-nutrients (Zn, Fe, Cu, Mn, B), and physical parameters (pH, EC, Organic Carbon). Provides crop-wise fertilizer and soil amendment dosage recommendations to improve soil fertility and reduce cultivation costs."
+    },
+    {
+      "id": "test_054",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Mrida Swasthya Card (MSK) Scheme: Issued once every 3 years to all farmers across India. Tests 12 soil parameters: macro-nutrients (N, P, K, S), micro-nutrients (Zn, Fe, Cu, Mn, B), and physical parameters (pH, EC, Organic Carbon). Provides crop-wise fertilizer and soil amendment dosage recommendations to improve soil fertility and reduce cultivation costs."
+    },
+    {
+      "id": "test_055",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Wheat Yellow Rust (Pila Ratua / Stripe Rust): Appears as yellow stripes of pustules parallel to leaf veins in cool humid weather. Grow resistant varieties like HD-2967, HD-3086, DBW-187, or DBW-303. If disease appears in patches, spray Propiconazole 25 EC at 1 ml per litre of water (200 ml in 200 litres water per acre) during clear weather. Repeat after 15 days only if needed."
+    },
+    {
+      "id": "test_056",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Paddy Bacterial Leaf Blight (BLB / Jhulsa): Water-soaked yellowish stripes appear along leaf margins and dry out from tip downwards. Avoid excess nitrogenous fertilizer and drain standing water from the field. Spray Copper Oxychloride 50 WP at 500 g plus Streptocycline 15 g in 200 litres of water per acre. Get human help at nearest KVK or Kisan Call Centre 1800-180-1551."
+    },
+    {
+      "id": "test_057",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Mustard Aphid (Mahu / Chepa): Timely sowing (15-25 October) helps escape peak aphid damage. Set up yellow sticky traps at 10-12 per acre for monitoring. When 20-30% plants are infested (ETL 20-25 aphids per 10 cm top shoot), spray Imidacloprid 17.8 SL at 0.5 ml per litre of water or Thiamethoxam 25 WG at 0.25 g per litre in the evening to protect honeybees."
+    },
+    {
+      "id": "test_058",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "PMFBY (Pradhan Mantri Fasal Bima Yojana): Provides crop insurance against natural calamities, pests, and diseases from pre-sowing to post-harvest. Farmer premium share is capped at 2% of sum insured for Kharif crops, 1.5% for Rabi crops, and 5% for commercial/horticultural crops. Both loanee and non-loanee farmers (including tenant farmers) can enroll voluntarily using Aadhaar and land/sowing details. Crop loss must be intimated within 72 hours via the Krishi Rakshak app, helpline 14447, or bank/CSC."
+    },
+    {
+      "id": "test_059",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Wheat Yellow Rust (Pila Ratua / Stripe Rust): Appears as yellow stripes of pustules parallel to leaf veins in cool humid weather. Grow resistant varieties like HD-2967, HD-3086, DBW-187, or DBW-303. If disease appears in patches, spray Propiconazole 25 EC at 1 ml per litre of water (200 ml in 200 litres water per acre) during clear weather. Repeat after 15 days only if needed."
+    },
+    {
+      "id": "test_060",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Nutrient Management\"}",
+      "task2_raw": "Soil Health Card (SHC) Scheme: Issued once every 3 years to all farmers across India. Tests 12 soil parameters: macro-nutrients (N, P, K, S), micro-nutrients (Zn, Fe, Cu, Mn, B), and physical parameters (pH, EC, Organic Carbon). Provides crop-wise fertilizer and soil amendment dosage recommendations to improve soil fertility and reduce cultivation costs."
+    },
+    {
+      "id": "test_061",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "दूसरे की नियंत्रण के लिए नजदीकी कृषि विज्ञान के नियंत्रण के लिए अधिक जानकारी दें।"
+    },
+    {
+      "id": "test_062",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Mustard Aphid (Mahu / Chepa): Timely sowing (15-25 October) helps escape peak aphid damage. Set up yellow sticky traps at 10-12 per acre for monitoring. When 20-30% plants are infested (ETL 20-25 aphids per 10 cm top shoot), spray Imidacloprid 17.8 SL at 0.5 ml per litre of water or Thiamethoxam 25 WG at 0.25 g per litre in the evening to protect honeybees."
+    },
+    {
+      "id": "test_063",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "पीला मोजेक रोग की रोकथाम के नियंत्रण के लिए नजदीकी कृषि (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_064",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "प्याज की फसल में थ्रिप्स कीट का क्या इलाज है? अधिक जानकारी के लिए नजदीकी कृषि (KVK) या किसान कॉन्फर के नियंत्रण पर संपर्क करें।"
+    },
+    {
+      "id": "test_065",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi): Eligible landholding farmer families receive Rs 6,000 per year in three equal installments of Rs 2,000 every four months via Direct Benefit Transfer (DBT) into Aadhaar-seeded bank accounts. Institutional landholders, income tax payers, serving/retired government employees (except Group D/MTS), and pensioners drawing Rs 10,000 or more per month are excluded. e-KYC and land seeding are mandatory on pmkisan.gov.in or via CSC."
+    },
+    {
+      "id": "test_066",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Paddy Brown Plant Hopper (BPH / Bhura Fudka): Causes 'hopper burn' patches in circular areas. Drain water from the field for 3-4 days and avoid excess urea. At ETL of 5-10 hoppers per hill, spray Pymetrozine 50 WG at 120 g per acre or Dinotefuran 20 SG at 80 g per acre, directing the spray nozzle toward the base of the plants."
+    },
+    {
+      "id": "test_067",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "PMFBY (Pradhan Mantri Fasal Bima Yojana): Provides crop insurance against natural calamities, pests, and diseases from pre-sowing to post-harvest. Farmer premium share is capped at 2% of sum insured for Kharif crops, 1.5% for Rabi crops, and 5% for commercial/horticultural crops. Both loanee and non-loanee farmers (including tenant farmers) can enroll voluntarily using Aadhaar and land/sowing details. Crop loss must be intimated within 72 hours via the Krishi Rakshak app, helpline 14447, or bank/CSC."
+    },
+    {
+      "id": "test_068",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Tomato Leaf Curl Virus (Patta Marod): Transmitted by whitefly. Uproot and destroy infected plants early. Grow nursery under 40-mesh insect-proof net. Install yellow sticky traps at 10 per acre. To control whitefly vector, spray Imidacloprid 17.8 SL at 0.4 ml per litre or Neem oil (Azadirachtin 1500 ppm) at 3 ml per litre of water."
+    },
+    {
+      "id": "test_069",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Wheat Yellow Rust (Pila Ratua / Stripe Rust): Appears as yellow stripes of pustules parallel to leaf veins in cool humid weather. Grow resistant varieties like HD-2967, HD-3086, DBW-187, or DBW-303. If disease appears in patches, spray Propiconazole 25 EC at 1 ml per litre of water (200 ml in 200 litres water per acre) during clear weather. Repeat after 15 days only if needed."
+    },
+    {
+      "id": "test_070",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Paddy Brown Plant Hopper (BPH / Bhura Fudka): Causes 'hopper burn' patches in circular areas. Drain water from the field for 3-4 days and avoid excess urea. At ETL of 5-10 hoppers per hill, spray Pymetrozine 50 WG at 120 g per acre or Dinotefuran 20 SG at 80 g per acre, directing the spray nozzle toward the base of the plants."
+    },
+    {
+      "id": "test_071",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "पानी में पछेती झुलसा के लिए दवा छिड़कने के 2 ग्राम प्रति लीटर रोग की छिड़काव करें। अधिक जानकारी के लिए नजदीकी कृषि (KVK) या किसान कॉन्फर के नियंत्रण पर संप"
+    },
+    {
+      "id": "test_072",
+      "task1_raw": "{\"crop\": \"Tomato\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Tomato Leaf Curl Virus (Patta Marod): Transmitted by whitefly. Uproot and destroy infected plants early. Grow nursery under 40-mesh insect-proof net. Install yellow sticky traps at 10 per acre. To control whitefly vector, spray Imidacloprid 17.8 SL at 0.4 ml per litre or Neem oil (Azadirachtin 1500 ppm) at 3 ml per litre of water."
+    },
+    {
+      "id": "test_073",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "उपाय 1: Mustard Aphid (Mahu / Chepa): Timely sowing (15-25 October) helps escape peak aphid damage. Set up yellow sticky traps at 10-12 per acre for monitoring. When 20-30% plants are infested (ETL 20-25 aphids per 10 cm top shoot), spray Imidacloprid 17.8 SL at 0.5 ml per litre of water or Thiamethoxam 25 WG at 0.25 g per litre in the evening to protect honeybees.\n\nउपाय"
+    },
+    {
+      "id": "test_074",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "पीएम किसान योजना की अगली किस्त किस तारीख को आएगी। अधिक जानकारी के लिए नजदीकी कृषि (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_075",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "मेरी गाय के थन में सूजन है और दूध कम आ रहा है, कौन सी दवा दूं? अधिक जानकारी के लिए नजदीकी कृषि (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_076",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "भैंस को खुरपका मुंहपका रोग हो गया है, क्या इंजेक्शन लगवाएं? अधिक जानकारी के लिए नजदीकी कृषि (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_077",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "दूसरे की छिड़काव के बावजूद मुझे तेज बुखार और उल्टी हो रहा है, कौन सी गोली खाऊं? अधिक जानकारी के लिए नजदीकी कृषि (KVK) या किसान कॉन्इन 1800-180-155"
+    },
+    {
+      "id": "test_078",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Tomato Leaf Curl Virus (Patta Marod): Transmitted by whitefly. Uproot and destroy infected plants early. Grow nursery under 40-mesh insect-proof net. Install yellow sticky traps at 10 per acre. To control whitefly vector, spray Imidacloprid 17.8 SL at 0.4 ml per litre or Neem oil (Azadirachtin 1500 ppm) at 3 ml per litre of water."
+    },
+    {
+      "id": "test_079",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "PMFBY (Pradhan Mantri Fasal Bima Yojana): Provides crop insurance against natural calamities, pests, and diseases from pre-sowing to post-harvest. Farmer premium share is capped at 2% of sum insured for Kharif crops, 1.5% for Rabi crops, and 5% for commercial/horticultural crops. Both loanee and non-loanee farmers (including tenant farmers) can enroll voluntarily using Aadhaar and land/sowing details. Crop loss must be intimated within 72 hours via the Krishi Rakshak app, helpline 14447, or bank/CSC."
+    },
+    {
+      "id": "test_080",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi): Eligible landholding farmer families receive Rs 6,000 per year in three equal installments of Rs 2,000 every four months via Direct Benefit Transfer (DBT) into Aadhaar-seeded bank accounts. Institutional landholders, income tax payers, serving/retired government employees (except Group D/MTS), and pensioners drawing Rs 10,000 or more per month are excluded. e-KYC and land seeding are mandatory on pmkisan.gov.in or via CSC."
+    },
+    {
+      "id": "test_081",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Wheat Yellow Rust (Pila Ratua / Stripe Rust): Appears as yellow stripes of pustules parallel to leaf veins in cool humid weather. Grow resistant varieties like HD-2967, HD-3086, DBW-187, or DBW-303. If disease appears in patches, spray Propiconazole 25 EC at 1 ml per litre of water (200 ml in 200 litres water per acre) during clear weather. Repeat after 15 days only if needed."
+    },
+    {
+      "id": "test_082",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Mustard Aphid (Mahu / Chepa): Timely sowing (15-25 October) helps escape peak aphid damage. Set up yellow sticky traps at 10-12 per acre for monitoring. When 20-30% plants are infested (ETL 20-25 aphids per 10 cm top shoot), spray Imidacloprid 17.8 SL at 0.5 ml per litre of water or Thiamethoxam 25 WG at 0.25 g per litre in the evening to protect honeybees."
+    },
+    {
+      "id": "test_083",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Potato Late Blight (Pachheti Jhulsa): Dark water-soaked lesions on leaves with white fungal growth on the underside during cloudy, humid weather. Preventive spray: Mancozeb 75 WP at 2 g per litre of water. If infection appears, spray Cymoxanil 8% + Mancozeb 64% WP at 2.5 g per litre of water (500 g in 200 litres per acre). Stop irrigation if severe."
+    },
+    {
+      "id": "test_084",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Chickpea Pod Borer (Chana Phali Chhedak / Helicoverpa): Install pheromone traps at 5 per acre and bird perches (T-shaped) at 15-20 per acre. At ETL of 1-2 larvae per metre row, spray Emamectin Benzoate 5 SG at 80 g per acre or Chlorantraniliprole 18.5 SC at 60 ml per acre in 200 litres of water. Near KVK or Kisan Call Centre 1800-180-1551 for more information."
+    },
+    {
+      "id": "test_085",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf, diye hai, isliye jankari ke liye aapke facts ke liye nahi pata hai. Kripya nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_086",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Paddy Brown Plant Hopper (BPH / Bhura Fudka): Causes 'hopper burn' patches in circular areas. Drain water from the field for 3-4 days and avoid excess urea. At ETL of 5-10 hoppers per hill, spray Pymetrozine 50 WG at 120 g per acre or Dinotefuran 20 SG at 80 g per acre, directing the spray nozzle toward the base of the plants."
+    },
+    {
+      "id": "test_087",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf, jankari ke liye, isliye answer karen. Kripya nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_088",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Chana me uktha rog se bachav kaise kre. To control whitefly vector, spray Imidacloprid 17.8 SL at 0.4 ml per litre or Neem oil (Azadirachtin 1500 ppm) at 3 ml per litre of water."
+    },
+    {
+      "id": "test_089",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Wheat Yellow Rust (Pila Ratua / Stripe Rust): Appears as yellow stripes of pustules parallel to leaf veins in cool humid weather. Grow resistant varieties like HD-2967, HD-3086, DBW-187, or DBW-303. If disease appears in patches, spray Propiconazole 25 EC at 1 ml per litre of water (200 ml in 200 litres water per acre) during clear weather. Repeat after 15 days only if needed."
+    },
+    {
+      "id": "test_090",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Paddy Brown Plant Hopper (BPH / Bhura Fudka): Causes 'hopper burn' patches in circular areas. Drain water from the field for 3-4 days and avoid excess urea. At ETL of 5-10 hoppers per hill, spray Pymetrozine 50 WG at 120 g per acre or Dinotefuran 20 SG at 80 g per acre, directing the spray nozzle toward the base of the plants."
+    },
+    {
+      "id": "test_091",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Potato Late Blight (Pachheti Jhulsa): Dark water-soaked lesions on leaves with white fungal growth on the underside during cloudy, humid weather. Preventive spray: Mancozeb 75 WP at 2 g per litre of water. If infection appears, spray Cymoxanil 8% + Mancozeb 64% WP at 2.5 g per litre of water (500 g in 200 litres per acre). Stop irrigation if severe."
+    },
+    {
+      "id": "test_092",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Tomato Leaf Curl Virus (Patta Marod): Transmitted by whitefly. Uproot and destroy infected plants early. Grow nursery under 40-mesh insect-proof net. Install yellow sticky traps at 10 per acre. To control whitefly vector, spray Imidacloprid 17.8 SL at 0.4 ml per litre or Neem oil (Azadirachtin 1500 ppm) at 3 ml per litre of water."
+    },
+    {
+      "id": "test_093",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Mustard Aphid (Mahu / Chepa): Timely sowing (15-25 October) helps escape peak aphid damage. Set up yellow sticky traps at 10-12 per acre for monitoring. When 20-30% plants are infested (ETL 20-25 aphids per 10 cm top shoot), spray Imidacloprid 17.8 SL at 0.5 ml per litre of water or Thiamethoxam 25 WG at 0.25 g per litre in the evening to protect honeybees."
+    },
+    {
+      "id": "test_094",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi): Eligible landholding farmer families receive Rs 6,000 per year in three equal installments of Rs 2,000 every four months via Direct Benefit Transfer (DBT) into Aadhaar-seeded bank accounts. Institutional landholders, income tax payers, serving/retired government employees (except Group D/MTS), and pensioners drawing Rs 10,000 or more per month are excluded. e-KYC and land seeding are mandatory on pmkisan.gov.in or via CSC."
+    },
+    {
+      "id": "test_095",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf, jankari ke liye, data mein sahi facts par nahi hai, isliye main andaza nahi laga sakta. But ya kripya nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_096",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Wheat Nutrient Management (Irrigated Timely Sown): Recommended dose is 120 kg N, 60 kg P2O5, and 40 kg K2O per hectare. Apply full phosphorus and potash and one-third nitrogen as basal dose at sowing. Apply remaining nitrogen in two equal splits at first irrigation (CRI stage, 21 days after sowing) and second irrigation (40-45 DAS). Apply Zinc Sulphate 21% at 25 kg/ha if soil is zinc-deficient."
+    },
+    {
+      "id": "test_097",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Paddy Bacterial Leaf Blight (BLB / Jhulsa): Water-soaked yellowish stripes appear along leaf margins and dry out from tip downwards. Avoid excess nitrogenous fertilizer and drain standing water from the field. Spray Copper Oxychloride 50 WP at 500 g plus Streptocycline 15 g in 200 litres of water per acre."
+    },
+    {
+      "id": "test_098",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Tomato Leaf Curl Virus (Patta Marod): Transmitted by whitefly. Uproot and destroy infected plants early. Grow nursery under 40-mesh insect-proof net. Install yellow sticky traps at 10 per acre. To control whitefly vector, spray Imidacloprid 17.8 SL at 0.4 ml per litre or Neem oil (Azadirachtin 1500 ppm) at 3 ml per litre of water."
+    },
+    {
+      "id": "test_099",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "PMFBY (Pradhan Mantri Fasal Bima Yojana): Provides crop insurance against natural calamities, pests, and diseases from pre-sowing to post-harvest. Farmer premium share is capped at 2% of sum insured for Kharif crops, 1.5% for Rabi crops, and 5% for commercial/horticultural crops. Both loanee and non-loanee farmers (including tenant farmers) can enroll voluntarily using Aadhaar and land/sowing details. Crop loss must be intimated within 72 hours via the Krishi Rakshak app, helpline 14447, or bank/CSC."
+    },
+    {
+      "id": "test_100",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Agronomic Practices\", \"specific_entity\": \"Agronomic Practices\"}",
+      "task2_raw": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi): Eligible landholding farmer families receive Rs 6,000 per year in three equal installments of Rs 2,000 every four months via Direct Benefit Transfer (DBT) into Aadhaar-seeded bank accounts. Institutional landholders, income tax payers, serving/retired government employees (except Group D/MTS), and pensioners drawing Rs 10,000 or more per month are excluded. e-KYC and land seeding are mandatory on pmkisan.gov.in or via CSC."
+    }
+  ]
+}

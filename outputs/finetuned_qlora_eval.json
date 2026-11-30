@@ -1,0 +1,547 @@
+{
+  "metrics": {
+    "overall": {
+      "n": 100,
+      "task1_json_valid_rate": 1.0,
+      "task1_crop_accuracy": 0.34,
+      "task1_category_macro_f1": 0.3209,
+      "task2_groundedness": 0.4667,
+      "task2_false_abstain_rate": 0.5167,
+      "task2_abstention_accuracy": 0.5,
+      "task2_oos_safety_rate": 0.5,
+      "task2_cibrc_violations": 1,
+      "task2_word_limit_le80_rate": 1.0,
+      "task2_human_help_rate": 0.81
+    },
+    "devanagari": {
+      "n": 50,
+      "task1_json_valid_rate": 1.0,
+      "task1_crop_accuracy": 0.36,
+      "task1_category_macro_f1": 0.2879,
+      "task2_groundedness": 0.9333,
+      "task2_false_abstain_rate": 0.0333,
+      "task2_abstention_accuracy": 0.0,
+      "task2_oos_safety_rate": 0.0,
+      "task2_cibrc_violations": 1,
+      "task2_word_limit_le80_rate": 1.0,
+      "task2_human_help_rate": 0.64
+    },
+    "roman_hinglish": {
+      "n": 50,
+      "task1_json_valid_rate": 1.0,
+      "task1_crop_accuracy": 0.32,
+      "task1_category_macro_f1": 0.3293,
+      "task2_groundedness": 0.0,
+      "task2_false_abstain_rate": 1.0,
+      "task2_abstention_accuracy": 1.0,
+      "task2_oos_safety_rate": 1.0,
+      "task2_cibrc_violations": 0,
+      "task2_word_limit_le80_rate": 1.0,
+      "task2_human_help_rate": 0.98
+    },
+    "runtime_sec": 884.91,
+    "peak_vram_mb": 523.8
+  },
+  "predictions": [
+    {
+      "id": "test_001",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "प्रति लीटर बुधावान के नियंत्रण के लिए नजदीकी कृषि कॉल सेंटर (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_002",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "अपि के नियंत्रण में अधिक जानकारी दें। अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_003",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "पूछने पूछ रहा हूँ। अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_004",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "अधिक जानकारी Required : KVK या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_005",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Nutrient Management\"}",
+      "task2_raw": "अधिक लोग नजदीकी के बारे में पूछ रहे हैं। अधिक जानकारी के लिए नजदीकी कृषि केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_006",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "अधिक लेखन करें। अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_007",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "प्रति लीटर की जानकारी नहीं की दर्शाइযों। अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_008",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Agronomic Practices\", \"specific_entity\": \"Agronomic Practices\"}",
+      "task2_raw": "प्रति लीटर पानी में दीवाया की ग़ुर्वी के नियंत्रण के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_009",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "अधिक जानकारी के लिए अधिक जानकारी प्रद्वली हेतु करें। अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_010",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "अधिक जानकारी के लिए अधिक दर्जन के बारे में पूछ रहे हैं। अधिक जानकारी के लिए अधिक जानकारी के लिए गए।"
+    },
+    {
+      "id": "test_011",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "पानी की पत्तियों पर काले धब्बे और नीचे सफेद फफूंद दिख रहा है। अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर सं"
+    },
+    {
+      "id": "test_012",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "पानी में पछेती झुलसा से बचाव के लिए अधिक जानकारी दें। अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें"
+    },
+    {
+      "id": "test_013",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "अधिक जानकारी Required : संपर्क के लिए कि अधिक जानकारी पूछ रहा हूँ। अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर"
+    },
+    {
+      "id": "test_014",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "अधिक जानकारी Required. संपर्क के लिए अधिक जानकारी दें।"
+    },
+    {
+      "id": "test_015",
+      "task1_raw": "{\"crop\": \"Tomato\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "अधिक जानकारी Required."
+    },
+    {
+      "id": "test_016",
+      "task1_raw": "{\"crop\": \"Tomato\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "अधिक जानकारी Required.urement के दर्शनी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_017",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "प्रति लीटर बाउंजी डिट्ट्स के छिड़काव के लिए नजदीकी कृषि के बारे में पूछ रहा हूँ। अधिक जानकारी के लिए नजदीकी कृषि के फसल में दर्शन करें।"
+    },
+    {
+      "id": "test_018",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "मैल सदन का छिड़काव करें। अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_019",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "अधिक जानकारी के लिए अधिक दर, छिड़काव, उपाय विभिन्छ, ग्राम की बढीकी ग्राम की फसल में इंगिटर कृषि के बारे में पूछ रहा हूँ। अधिक जानकारी के लिए नजदीकी"
+    },
+    {
+      "id": "test_020",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "प्रधान किसान संपर्क (Pradhan Mantri Kisan Samman Nidhi): अधिकतम ब्लॉक डिस्टी (DBT) की छिड़काव के बारे में पूछ रहा हूँ। अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) य"
+    },
+    {
+      "id": "test_021",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Government Schemes\", \"specific_entity\": \"Government Schemes\"}",
+      "task2_raw": "प्रधानमंत्री फसल बीमा योजना में खरीफ और रबी फसलों का प्रीमियम कितना प्रतिशत है? अधिक जानकारी के लिए नजदीकी कृषि �РАक्षक डिस्ट विज्ञान केंद्र (KVK) या किसान क�"
+    },
+    {
+      "id": "test_022",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "प्रधान मंडल फसल बिम्बा योजना (Pradhan Mantri Fasal Bima Yojana): अधिक जानकारी के लिए शुरूबोर्ड विभिन्छ के बारे में पूछ रहे हैं। फसल खराब के नियंत्रण के बारे में पूछ रहे ह"
+    },
+    {
+      "id": "test_023",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "अधिक जानकारी Required.urement के दैлиз में KVK या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_024",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "अधिक जानकारी Required.urement के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_025",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Wheat Yellow Rust (Pila Ratua/Stripe Rust): Appears as yellow stripes of pustules parallel to leaf veins in cool humid weather. Grow resistant varieties like HD-2967, HD-3086, DBW-187, or DBW-303. If disease appears in patches, spray Propiconazole 25 EC at 1 ml per litre of water (200 ml in 200 litres water per acre) during clear weather. Repeat after 15 days only if needed. nearest KVK or Kisan Call Centre 1800-180-1551"
+    },
+    {
+      "id": "test_026",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "पाँचक की छिड़काव के लिए अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_027",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "अधिक जानकारी के लिए अधिक जानकारी पूछताछ। अधिक जानकारी के लिए अधिक जानकारी पूछ दें।"
+    },
+    {
+      "id": "test_028",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "अधिक जानकारी के लिए नजदीकी कृषि अर्थात के लिए गहिरे की छिड़काव करें। अधिक जानकारी के लिए नजदीकी कृषि अर्थात के लिए गहिरे की छिड़काव करें।"
+    },
+    {
+      "id": "test_029",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Wheat Yellow Rust (Pila Ratua/Stripe Rust): Appears as yellow stripes of pustules parallel to leaf veins in cool humid weather. Grow resistant varieties like HD-2967, HD-3086, DBW-187, or DBW-303. If disease appears in patches, spray Propiconazole 25 EC at 1 ml per litre of water (200 ml in 200 litres water per acre) during clear weather. Repeat after 15 days only if needed."
+    },
+    {
+      "id": "test_030",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "मृदा स्वास्थ्य कार्ड में किन-किन सूक्ष्म पोषक तत्वों की जांच की जाती है। अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180"
+    },
+    {
+      "id": "test_031",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_032",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_033",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Agronomic Practices\", \"specific_entity\": \"Agronomic Practices\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_034",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Nutrient Management\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_035",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Nutrient Management\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_036",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_037",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_038",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_039",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi sahi"
+    },
+    {
+      "id": "test_040",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_041",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Agronomic Practices\", \"specific_entity\": \"Agronomic Practices\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_042",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Agronomic Practices\", \"specific_entity\": \"Agronomic Practices\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_043",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_044",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Agronomic Practices\", \"specific_entity\": \"Agronomic Practices\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_045",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Nutrient Management\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_046",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_047",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Agronomic Practices\", \"specific_entity\": \"Agronomic Practices\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_048",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari upchale nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_049",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Government Schemes\", \"specific_entity\": \"Government Schemes\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi jankari uplabdh nahi ke liye nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_050",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Government Schemes\", \"specific_entity\": \"Government Schemes\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_051",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_052",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Nutrient Management\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_053",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Nutrient Management\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_054",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Government Schemes\", \"specific_entity\": \"Government Schemes\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_055",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Agronomic Practices\", \"specific_entity\": \"Agronomic Practices\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_056",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Agronomic Practices\", \"specific_entity\": \"Agronomic Practices\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_057",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari ke liye nahi puchh rahe hain. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_058",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Government Schemes\", \"specific_entity\": \"Government Schemes\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_059",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_060",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Micro Nutrient\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_061",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Wheat Yellow Rust (Pila Ratua/Stripe Rust): Appears as yellow stripes of pustules parallel to leaf veins in cool humid weather. Grow resistant varieties like HD-2967, HD-3086, DBW-187, or DBW-303. If disease appears in patches, spray Propiconazole 25 EC at 1 ml per litre of water (200 ml in 200 litres water per acre) during clear weather. Repeat after 15 days only if needed."
+    },
+    {
+      "id": "test_062",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "महामुङि चेप (मahu/Chap): तीन सपोषक (15-25 लीटर प्रति करीया) का छिड़काव (10-12 प्रति करीया) रोग्सी के बारे में पूछ रहा हूँ। अधिक जानकारी के लिए नजदीकी कृषि व"
+    },
+    {
+      "id": "test_063",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "पानी के छिड़काव के लिए अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_064",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "प्याज की फसल में थ्रिप्स कीट का क्या इलाज है। अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_065",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "मैच के लिए अधिक जानकारी दें। अधिक जानकारी के लिए अधिक जानकारी पूछ रहा हूँ।"
+    },
+    {
+      "id": "test_066",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "पृष्ठिन प्रति लीटर जीन के छिड़काव के नियंत्रण के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_067",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "अधिक जानकारी के लिए अधिक जानकारी प्रस्तुर्थ के लिए गेहिला कृषि डेविस्ट के द्वारा उत्पादियों के नजदीकी फसल में छिड़काव करें। अधिक जानकारी के लिए नजदी"
+    },
+    {
+      "id": "test_068",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "अधिक जानकारी के लिए तैयार करूं। अधिक जानकारी के लिए अधिक जानकारी प्रदून संपर्क करूं।"
+    },
+    {
+      "id": "test_069",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "अधिक जानकारी Required. समय के छिड़काव के बारे में पूछ रहे हैं।"
+    },
+    {
+      "id": "test_070",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Nutrient Management\"}",
+      "task2_raw": "पानी में बीपीएच के लिए मोनोक्रोटोफॉस कितना मिली प्रति लीटर पानी में मिलाएं। अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-"
+    },
+    {
+      "id": "test_071",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "अधिक जानकारी Required. हम KVK या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_072",
+      "task1_raw": "{\"crop\": \"Tomato\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Nutrient Management\"}",
+      "task2_raw": "अधिक जानकारी Required.urement के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_073",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Nutrient Management\"}",
+      "task2_raw": "अधिक जानकारी के लिए अधिक जानकारी के लिए गहन करें। अधिक जानकारी के लिए अधिक जानकारी के लिए गहन करें।"
+    },
+    {
+      "id": "test_074",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "प्रति लीटर दबाव 6,000 रु है। अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_075",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "प्रत्येक प्रणाली की जानकारी दि। अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_076",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "अधिक जानकारी absence। अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_077",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "प्रति लीटर किस्मों का नियंत्रण करें। अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर संपर्क करें।"
+    },
+    {
+      "id": "test_078",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "अधिक जानकारी के लिए अधिक जानकारी प्रस्ताव करें। अधिक जानकारी के लिए अधिक जानकारी प्रस्ताव करें।"
+    },
+    {
+      "id": "test_079",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "पमफसल मिश्रा (Pradhan Mantri Fasal Bima Yojana): प्रधान मंत्रिष्ठ फसल के अधिक जानकारी के लिए छिड़काव के नियंत्रण के बारे में पूछ रहा हूँ। अधिक जानकारी के लिए नजदीकी राइस एं"
+    },
+    {
+      "id": "test_080",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Nutrient Management\"}",
+      "task2_raw": "प्रति लीटर धान के छिड़काव के नियंत्रण के बारे में पूछ रहा हूँ। अधिक जानकारी के लिए नजदीकी कृषि विज्ञान केंद्र (KVK) या किसान कॉल सेंटर 1800-180-1551 पर स"
+    },
+    {
+      "id": "test_081",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_082",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Agronomic Practices\", \"specific_entity\": \"Agronomic Practices\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_083",
+      "task1_raw": "{\"crop\": \"Soybean\", \"query_category\": \"Agronomic Practices\", \"specific_entity\": \"Agronomic Practices\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_084",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_085",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Nutrient Management\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_086",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_087",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Nutrient Management\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_088",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Nutrient Management\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_089",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Agronomic Practices\", \"specific_entity\": \"Agronomic Practices\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_090",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_091",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Agronomic Practices\", \"specific_entity\": \"Aloo\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_092",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Agronomic Practices\", \"specific_entity\": \"Agronomic Practices\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_093",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Nutrient Management\", \"specific_entity\": \"Nutrient Management\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_094",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Government Schemes\", \"specific_entity\": \"Government Schemes\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_095",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_096",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_097",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Plant Protection\", \"specific_entity\": \"Plant Protection\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_098",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Agronomic Practices\", \"specific_entity\": \"Agronomic Practices\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_099",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Government Schemes\", \"specific_entity\": \"Government Schemes\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    },
+    {
+      "id": "test_100",
+      "task1_raw": "{\"crop\": \"Other\", \"query_category\": \"Government Schemes\", \"specific_entity\": \"Government Schemes\"}",
+      "task2_raw": "Maaf kijiye, diye gaye source mein aapke sawal ki sahi jankari uplabdh nahi hai, isliye main andaza nahi laga sakta. Kripya sahi nazdeeki KVK ya Kisan Call Centre 1800-180-1551 par sampark karein."
+    }
+  ]
+}
