@@ -1,0 +1,36 @@
+{
+  "raw_total": 1000000,
+  "hindi_belt_rows": 542994,
+  "after_length_and_schema_filter": 461768,
+  "after_boilerplate_filter": 393711,
+  "after_taxonomy_mapping": 315205,
+  "removed_cibrc_prohibited": 2638,
+  "removed_out_of_scope": 4716,
+  "removed_exact_duplicates": 227718,
+  "candidate_pool_before_near_dedup": 20000,
+  "removed_near_duplicates": 1051,
+  "final_clean_kcc_rows": 6000,
+  "category_distribution": {
+    "Plant Protection": 1891,
+    "Weather": 1337,
+    "Government Schemes": 1003,
+    "Agronomic Practices": 606,
+    "Nutrient Management": 563,
+    "Varieties & Seeds": 324,
+    "Market & Price": 276
+  },
+  "top_crops": {
+    "Other": 2462,
+    "Paddy": 732,
+    "Wheat": 664,
+    "Sugarcane": 245,
+    "Mustard": 244,
+    "Chickpea": 223,
+    "Potato": 190,
+    "Tomato": 180,
+    "Onion": 158,
+    "Chillies": 154,
+    "Cotton": 129,
+    "Black Gram": 120
+  }
+}
