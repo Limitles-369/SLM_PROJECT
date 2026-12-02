@@ -50,6 +50,10 @@ We fine-tuned `Qwen/Qwen2.5-0.5B-Instruct` (494M base params) using **4-bit NF4 
 3. **Quantisation & Script Asymmetry in 0.5B:** QLoRA improved over `base_0.5b` (`0.06 -> 0.34` crop acc, `0.075 -> 0.50` abstention, `0.29 -> 0.81` KVK/KCC referral), but `Q4_K_M` quantisation caused a sharp drop in category F1 (`0.321 -> 0.203`) and abstention (`0.500 -> 0.075`). Meanwhile, 4-bit PyTorch showed a stark script split: Hinglish over-abstained (`1.00` false-abstain) while Devanagari under-abstained (`0.00`), caused by the `<=512` token filter disproportionately keeping shorter Hinglish abstentions.
 4. **Deployment Mitigation:** In `demo.py`, pairing the `Q4_K_M` GGUF with our deterministic `src/safety.py` guardrail and transliterated snippet retrieval guarantees 0 CIBRC/OOS leaks and 100% KVK/KCC referral at 35.11 tok/s.
 
+## 6. Compute Cost & AI Tool Disclosure
+- **Compute Cost:** **\$0** (all data processing, QLoRA fine-tuning, GGUF quantisation, and CPU/GPU evaluations ran locally on an NVIDIA GTX 1650 4 GB laptop GPU and Intel Core i5-11400H CPU).
+- **AI Coding Tools:** Used Antigravity AI coding assistant to scaffold the pipeline modules (`src/`, `scripts/`), debug `GradScaler` / `max_length` truncation issues, and format evaluation tables; all datasets, cleaning counts, and benchmark metrics were executed and verified directly on local hardware.
+
 ---
 
 ## Appendix: Data Provenance & Licences

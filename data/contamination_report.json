@@ -1,6 +1,6 @@
 {
   "test_size": 100,
-  "train_val_queries": 5660,
+  "train_val_queries": 5820,
   "exact_overlap": 0,
   "word_5gram_overlap": 0,
   "fuzzy_ge_80_overlap": 0,

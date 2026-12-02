@@ -1,7 +1,13 @@
 .venv/
+.vscode/
+tools/
 __pycache__/
 *.pyc
 data/raw/
+data/dakshina_hi_lexicon.json
+data/kcc_cleaned.parquet
+data/train_sft.jsonl
+data/val_sft.jsonl
 models/
 outputs/
 *.gguf
