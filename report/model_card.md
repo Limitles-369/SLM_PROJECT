@@ -2,6 +2,7 @@
 
 ## 1. Model Details
 - **Model Name:** `qwen25-0.5b-agri` (LoRA adapter + merged FP16 / GGUF `Q4_K_M`, `Q8_0`, `F16`)
+- **Model Weights:** https://huggingface.co/Limitless-369/qwen25-0.5b-kisan-agri-slm
 - **Base Model:** `Qwen/Qwen2.5-0.5B-Instruct` (~494M base parameters; 8.80M trainable LoRA parameters, 1.75%)
 - **Languages & Scripts:** Hindi (Devanagari) and Roman-script Hinglish (code-mixed with English)
 - **Quantisation:** 4-bit NF4 (training/GPU) and GGUF `Q4_K_M` (379.4 MB on disk, 409.9 MB CPU RSS RAM)
